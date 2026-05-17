@@ -1,0 +1,7 @@
+# Dépendances principales
+# Ajoutez ici vos packages : pip freeze > requirements.txt
+
+# Exemple de dépendances communes:
+# requests==2.31.0
+# python-dotenv==1.0.0
+# sqlalchemy==2.0.0
